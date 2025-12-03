@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay | Premium Hotel Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">LuxeStay</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#book" class="btn-primary">Book Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Experience Luxury Like Never Before</h1>
+            <p>Your sanctuary of elegance and comfort.</p>
+            <a href="#rooms" class="btn-secondary">Explore Rooms</a>
+        </div>
+        <div class="booking-form-container">
+            <form class="booking-form">
+                <div class="form-group">
+                    <label for="check-in">Check In</label>
+                    <input type="date" id="check-in">
+                </div>
+                <div class="form-group">
+                    <label for="check-out">Check Out</label>
+                    <input type="date" id="check-out">
+                </div>
+                <div class="form-group">
+                    <label for="guests">Guests</label>
+                    <select id="guests">
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4+ Guests</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Check Availability</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Featured Rooms -->
+    <section id="rooms" class="section rooms">
+        <div class="container">
+            <h2 class="section-title">Our Suites</h2>
+            <div class="rooms-grid">
+                <!-- Room cards will go here -->
+                <div class="room-card">
+                    <div class="room-image" style="background-color: #ddd;"></div>
+                    <div class="room-info">
+                        <h3>Deluxe Suite</h3>
+                        <p>$250 / Night</p>
+                        <a href="#" class="btn-text">View Details</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image" style="background-color: #ddd;"></div>
+                    <div class="room-info">
+                        <h3>Ocean View</h3>
+                        <p>$350 / Night</p>
+                        <a href="#" class="btn-text">View Details</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image" style="background-color: #ddd;"></div>
+                    <div class="room-info">
+                        <h3>Presidential Suite</h3>
+                        <p>$500 / Night</p>
+                        <a href="#" class="btn-text">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="amenities" class="section amenities">
+        <div class="container">
+            <h2 class="section-title">Amenities</h2>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <i class="icon">🏊</i>
+                    <h3>Infinity Pool</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="icon">🍽️</i>
+                    <h3>Fine Dining</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="icon">💆</i>
+                    <h3>Spa & Wellness</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="icon">🍸</i>
+                    <h3>Cocktail Bar</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>LuxeStay</h3>
+                    <p>123 Luxury Ave, Paradise City</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeStay. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
